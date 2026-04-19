@@ -1,0 +1,21 @@
+# Maven build output
+target/
+dependency-reduced-pom.xml
+
+# SQLite database (runtime data – do not commit)
+*.db
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
